@@ -1,0 +1,6 @@
+spring.application.name=sai-collection-service
+spring.data.mongodb.uri=mongodb://localhost:27017/saicollectiondb
+default.admin.role=1234
+default.user.role=5678
+maxAttempt=5
+validTimeDurationSec=180

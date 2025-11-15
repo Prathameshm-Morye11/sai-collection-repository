@@ -1,0 +1,27 @@
+{"properties": [
+  {
+    "name": "default_admin_role",
+    "type": "java.lang.String",
+    "description": "A description for 'default_admin_role'"
+  },
+  {
+    "name": "default.admin.role",
+    "type": "java.lang.String",
+    "description": "A description for 'default.admin.role'"
+  },
+  {
+    "name": "default.user.role",
+    "type": "java.lang.String",
+    "description": "A description for 'default.user.role'"
+  },
+  {
+    "name": "validTimeDurationSec",
+    "type": "java.lang.String",
+    "description": "A description for 'validTimeDurationSec'"
+  },
+  {
+    "name": "maxAttempt",
+    "type": "java.lang.String",
+    "description": "A description for 'maxAttempt'"
+  }
+]}
